@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cinevision Media Works | Production House in Ranchi</title>
+<meta name="description" content="Cinevision Media Works is a professional production house in Ranchi specializing in cinematic films, political campaigns, commercial ads and event coverage.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:#0b0b0b;
+    color:#fff;
+    scroll-behavior:smooth;
+}
+nav{
+    position:fixed;
+    width:100%;
+    background:rgba(0,0,0,0.85);
+    padding:15px;
+    text-align:center;
+    z-index:1000;
+}
+nav a{
+    color:#fff;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:500;
+}
+header{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1497032205916-ac775f0649ae') center/cover;
+}
+header h1{
+    font-size:3.5rem;
+    animation:fadeIn 2s ease-in-out;
+}
+header p{
+    margin-top:15px;
+    font-size:18px;
+    animation:fadeIn 3s ease-in-out;
+}
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 30px;
+    background:#e50914;
+    color:#fff;
+    text-decoration:none;
+    border-radius:30px;
+}
+section{
+    padding:80px 20px;
+    text-align:center;
+}
+.services,.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+.card{
+    background:#1a1a1a;
+    padding:25px;
+    width:250px;
+    border-radius:12px;
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-8px);
+}
+.gallery img{
+    width:300px;
+    border-radius:10px;
+}
+iframe{
+    width:90%;
+    max-width:800px;
+    height:450px;
+    border-radius:10px;
+}
+.map iframe{
+    height:300px;
+}
+footer{
+    background:#000;
+    padding:20px;
+    text-align:center;
+}
+.whatsapp-float{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 18px;
+    border-radius:50%;
+    text-decoration:none;
+    font-size:20px;
+}
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+@media(max-width:768px){
+    header h1{font-size:2.2rem;}
+    iframe{height:250px;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#showreel">Showreel</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<header>
+<div>
+<h1>Cinevision Media Works</h1>
+<p>Professional Production House in Ranchi | Cinematic Storytelling Experts</p>
+<a href="https://wa.me/917004530877" class="btn">Start Your Project</a>
+</div>
+</header>
+
+<section id="about">
+<h2>About Us</h2>
+<p>We create powerful cinematic visuals for brands, political campaigns, businesses and events across Ranchi and Jharkhand.</p>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="services">
+<div class="card"><h3>Film Production</h3><p>Short films & documentaries</p></div>
+<div class="card"><h3>Political Campaigns</h3><p>Election promotional videos</p></div>
+<div class="card"><h3>Commercial Ads</h3><p>Brand & business ads</p></div>
+<div class="card"><h3>Event Coverage</h3><p>Professional multi-camera shoots</p></div>
+</div>
+</section>
+
+<section id="showreel">
+<h2>Our Showreel</h2>
+<iframe src="https://www.youtube.com/embed/@CineVision-s2u" frameborder="0" allowfullscreen></iframe>
+</section>
+
+<section id="gallery">
+<h2>Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1485846234645-a62644f84728">
+<img src="https://images.unsplash.com/photo-1505685296765-3a2736de412f">
+<img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f">
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>📍 Ranchi, Jharkhand</p>
+<p>📞 7004530877</p>
+<div class="map">
+<iframe src="https://www.google.com/maps?q=Ranchi&output=embed"></iframe>
+</div>
+</section>
+
+<footer>
+© 2026 Cinevision Media Works | Ranchi
+</footer>
+
+<a href="https://wa.me/917004530877" class="whatsapp-float">💬</a>
+
+</body>
+</html>
